@@ -1,0 +1,120 @@
+---
+title: "Deborah's page "
+icon:
+  name: "🤩"
+  style: "regular"
+  library: "fontawesome"
+description: "let's describe the page."
+---
+
+import UntitledPage from '/snippets/untitled-page.mdx';
+
+This is my page. I will build different components.
+
+## this is heading 2
+
+- a bullet list
+- a bullet item
+  - nested list
+  - nested list
+    1. numbered list in bullet list. 
+
+| Header 1 | Header 2 | Header 3 |  |
+| --- | --- | --- | --- |
+| test | a | page |  |
+| can i easily move the rows? | yes i can | tha'ts nnice |  |
+| Lovely | wonderful | amaing |  |
+| Lovely | wonderful | amaing |  |
+| can i easily move the rows? | can i easily move the rows? |  |  |
+| test | test |  |  |
+
+| Header 1 | Header 2 | Header 3 |  |
+| :-- | :-- | :-- | :-- |
+| test | a | page |  |
+| can i easily move the rows? | yes i can | tha'ts nnice |  |
+| Lovely | wonderful | amaing |  |
+| Lovely | wonderful | amaing |  |
+| can i easily move the rows? | can i easily move the rows? |  |  |
+| test | test |  |  |
+
+<Info>
+  Tea is good for you
+</Info>
+
+<Note>
+  Note: This is the time to turn the kettle on
+</Note>
+
+<Danger>
+  Warning: No tea left
+</Danger>
+
+<Tip>
+  Tip: Tea is best brewed for 3 minutes and then you add the milk
+</Tip>
+
+<Warning>
+  It's nearly tea time...better get the biscuits out
+</Warning>
+
+<Card title="Info you may need" icon="sparkles">
+  Who can use this: Me
+
+  What plans? All plans
+
+  Which permissions: those permissions
+</Card>
+
+<Steps>
+  <Step>
+    This is how we do steps
+  </Step>
+  <Step>
+    This is how they do steps
+
+    - 1
+      - 2
+  </Step>
+  <Step title="Add your milk">
+  </Step>
+</Steps>
+
+<Accordion title="A header">
+  A header for the accordion
+</Accordion>
+
+<AccordionGroup>
+  <Accordion title="CRM FAQs">
+    <AccordionGroup>
+      <Accordion title="How do we connect?">
+      </Accordion>
+    </AccordionGroup>
+  </Accordion>
+
+  <Accordion title="Salesforce">
+    <Accordion title="What permissions?">
+    </Accordion>
+  </Accordion>
+</AccordionGroup>
+
+<Tabs>
+  <Tab title="SAlesforce">
+    This is for Salesforce
+  </Tab>
+  <Tab title="HubSpot">
+    This is for HubSpot
+
+    <Prompt description="Identifies customers about to churn" actions={["copy"]}>
+    Look for calls that have indications that customers are unhappy. Find the feature or 3 that are causing their unhappiness...Suggest 3 ways to counter their claims, or if the product doesn't have a decent alternative, consider a solution that could help them, which won't involve them running off
+    </Prompt>
+
+    ```mermaid
+    ```
+  </Tab>
+</Tabs>
+
+<Prompt description="prompt" actions={["copy"]}>
+prompt
+</Prompt>
+
+<UntitledPage />

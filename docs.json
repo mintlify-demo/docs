@@ -111,7 +111,8 @@
                 "icon": "rocket",
                 "pages": [
                   "index",
-                  "quickstart"
+                  "quickstart",
+                  "deborahs-page"
                 ]
               },
               {
