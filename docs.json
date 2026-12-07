@@ -337,7 +337,6 @@
                 "pages": [
                   "acme/plans-and-pricing",
                   "acme/free-trial",
-                  "acme/shipping",
                   "acme/refunds"
                 ]
               },
@@ -369,7 +368,9 @@
               },
               {
                 "group": "Orders",
-                "pages": []
+                "pages": [
+                  "acme/shipping"
+                ]
               }
             ]
           },
