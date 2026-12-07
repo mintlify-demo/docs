@@ -336,7 +336,9 @@
                 "icon": "id-card",
                 "pages": [
                   "acme/plans-and-pricing",
-                  "acme/free-trial"
+                  "acme/free-trial",
+                  "acme/shipping",
+                  "acme/refunds"
                 ]
               },
               {
@@ -363,13 +365,6 @@
                   "playbook/escalation-process",
                   "playbook/refund-approvals",
                   "playbook/hours-and-on-call"
-                ]
-              },
-              {
-                "group": "Orders",
-                "pages": [
-                  "acme/shipping",
-                  "acme/refunds"
                 ]
               }
             ]
