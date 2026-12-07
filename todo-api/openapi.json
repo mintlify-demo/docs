@@ -555,6 +555,21 @@
               false
             ]
           },
+          "due_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Due Date",
+            "description": "Optional due date (YYYY-MM-DD).",
+            "examples": [
+              "2026-01-31"
+            ]
+          },
           "id": {
             "type": "integer",
             "title": "Id",
@@ -600,6 +615,21 @@
             "default": false,
             "examples": [
               false
+            ]
+          },
+          "due_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Due Date",
+            "description": "Optional due date (YYYY-MM-DD).",
+            "examples": [
+              "2026-01-31"
             ]
           }
         },
