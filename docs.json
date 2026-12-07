@@ -336,8 +336,7 @@
                 "icon": "id-card",
                 "pages": [
                   "acme/plans-and-pricing",
-                  "acme/free-trial",
-                  "acme/refunds"
+                  "acme/free-trial"
                 ]
               },
               {
@@ -369,7 +368,8 @@
               {
                 "group": "Orders",
                 "pages": [
-                  "acme/shipping"
+                  "acme/shipping",
+                  "acme/refunds"
                 ]
               }
             ]
