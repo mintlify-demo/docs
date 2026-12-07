@@ -38,6 +38,16 @@ icon: flask
     { "is_palindrome": true, "text": "Racecar" }
     ```
   </Tab>
+
+  <Tab title="Slug">
+    ```json Request to /slugify
+    { "text": "Héllo, Mintlify Docs!" }
+    ```
+
+    ```json Response
+    { "original": "Héllo, Mintlify Docs!", "slug": "hello-mintlify-docs" }
+    ```
+  </Tab>
 </Tabs>
 
 ## Modo estricto de palíndromo {#strict-palindrome-mode}
@@ -47,6 +57,26 @@ De forma predeterminada, `/palindrome` ignora las mayúsculas, los espacios y la
 <ParamField body="ignore_case_and_punctuation" type="boolean" default="true">
   Cuando es `false`, `Racecar` **no** es un palíndromo (R mayúscula), pero `racecar` sí lo es.
 </ParamField>
+
+## Opciones de slug {#slug-options}
+
+`/slugify` convierte el texto a minúsculas, elimina los acentos (`é` pasa a ser `e`) y descarta todo lo que no sea una letra o un dígito. Usa estos campos opcionales para ajustar el slug:
+
+<ParamField body="separator" type="string" default="-">
+  Carácter que se coloca entre las palabras. Debe ser `-` o `_`. Cualquier otro valor devuelve un `422`.
+</ParamField>
+
+<ParamField body="max_length" type="integer">
+  Longitud máxima del slug, de `1` a `200`. Los slugs más largos se recortan a esta longitud y se elimina cualquier separador final.
+</ParamField>
+
+```json Request to /slugify
+{ "text": "The quick brown fox", "separator": "_", "max_length": 10 }
+```
+
+```json Response
+{ "original": "The quick brown fox", "slug": "the_quick" }
+```
 
 <AccordionGroup>
   <Accordion title="¿Qué cuenta como palabra?">

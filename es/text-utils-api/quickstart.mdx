@@ -1,6 +1,6 @@
 ---
 title: Inicio rápido
-description: Ejecuta la Text Utils API en local y llama a los tres endpoints.
+description: Ejecuta la Text Utils API en local y llama a los cuatro endpoints.
 icon: rocket
 ---
 
@@ -58,6 +58,18 @@ icon: rocket
     curl -X POST http://localhost:8000/palindrome \
       -H 'Content-Type: application/json' \
       -d '{"text": "A man, a plan, a canal: Panama"}'
+    ```
+  </Step>
+
+  <Step title="Crear un slug para URL">
+    ```bash
+    curl -X POST http://localhost:8000/slugify \
+      -H 'Content-Type: application/json' \
+      -d '{"text": "Hello, Mintlify Docs!"}'
+    ```
+
+    ```json
+    { "original": "Hello, Mintlify Docs!", "slug": "hello-mintlify-docs" }
     ```
   </Step>
 </Steps>
