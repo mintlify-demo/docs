@@ -38,6 +38,20 @@ icon: flask
     { "is_palindrome": true, "text": "Racecar" }
     ```
   </Tab>
+
+  <Tab title="Slugify">
+    ```json Request to /slugify
+    { "text": "Héllo, Mintlify Docs!" }
+    ```
+
+    ```json Response
+    { "original": "Héllo, Mintlify Docs!", "slug": "hello-mintlify-docs" }
+    ```
+
+    <Note>
+      Accents are removed (`é` becomes `e`) and anything that is not a letter or digit is dropped. Set `separator` to `_` to join words with underscores, and `max_length` (1 to 200) to cut long slugs. A trailing separator is removed after the cut, so `{"text": "The quick brown fox", "separator": "_", "max_length": 10}` returns `the_quick`. Any other `separator` returns a `422`.
+    </Note>
+  </Tab>
 </Tabs>
 
 ## Strict palindrome mode
