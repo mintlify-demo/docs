@@ -366,6 +366,10 @@
                   "playbook/refund-approvals",
                   "playbook/hours-and-on-call"
                 ]
+              },
+              {
+                "group": "Orders",
+                "pages": []
               }
             ]
           },
