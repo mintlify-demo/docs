@@ -338,7 +338,8 @@
                   "acme/plans-and-pricing",
                   "acme/free-trial",
                   "acme/shipping",
-                  "acme/refunds"
+                  "acme/refunds",
+                  "acme/gift-cards"
                 ]
               },
               {
@@ -617,7 +618,8 @@
                   "es/acme/plans-and-pricing",
                   "es/acme/free-trial",
                   "es/acme/shipping",
-                  "es/acme/refunds"
+                  "es/acme/refunds",
+                  "es/acme/gift-cards"
                 ]
               },
               {
@@ -886,7 +888,8 @@
                   "fr/acme/plans-and-pricing",
                   "fr/acme/free-trial",
                   "fr/acme/shipping",
-                  "fr/acme/refunds"
+                  "fr/acme/refunds",
+                  "fr/acme/gift-cards"
                 ]
               },
               {
