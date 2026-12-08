@@ -1,6 +1,6 @@
 ---
 title: Quickstart
-description: Run the Text Utils API locally and call all four endpoints.
+description: Run the Text Utils API locally and call all three endpoints.
 icon: rocket
 ---
 
@@ -51,6 +51,10 @@ icon: rocket
       -H 'Content-Type: application/json' \
       -d '{"text": "to be or not to be"}'
     ```
+
+    ```json
+    { "words": 6, "unique_words": 4, "characters": 18, "lines": 1 }
+    ```
   </Step>
 
   <Step title="Check a palindrome">
@@ -59,17 +63,9 @@ icon: rocket
       -H 'Content-Type: application/json' \
       -d '{"text": "A man, a plan, a canal: Panama"}'
     ```
-  </Step>
-
-  <Step title="Make a URL slug">
-    ```bash
-    curl -X POST http://localhost:8000/slugify \
-      -H 'Content-Type: application/json' \
-      -d '{"text": "Hello, Mintlify Docs!"}'
-    ```
 
     ```json
-    { "original": "Hello, Mintlify Docs!", "slug": "hello-mintlify-docs" }
+    { "is_palindrome": true, "text": "A man, a plan, a canal: Panama" }
     ```
   </Step>
 </Steps>

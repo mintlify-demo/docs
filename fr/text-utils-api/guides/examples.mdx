@@ -38,20 +38,6 @@ icon: flask
     { "is_palindrome": true, "text": "Racecar" }
     ```
   </Tab>
-
-  <Tab title="Slug">
-    ```json Request to /slugify
-    { "text": "Héllo, Mintlify Docs!" }
-    ```
-
-    ```json Response
-    { "original": "Héllo, Mintlify Docs!", "slug": "hello-mintlify-docs" }
-    ```
-
-    <Note>
-      Les accents sont supprimés (`é` devient `e`) et tout ce qui n'est pas une lettre ou un chiffre est retiré. Définissez `separator` sur `_` pour relier les mots par des tirets bas, et `max_length` (de 1 à 200) pour raccourcir les slugs longs. Le séparateur final est supprimé après la coupe : `{"text": "The quick brown fox", "separator": "_", "max_length": 10}` renvoie donc `the_quick`. Toute autre valeur de `separator` renvoie une `422`.
-    </Note>
-  </Tab>
 </Tabs>
 
 ## Mode palindrome strict {#strict-palindrome-mode}
