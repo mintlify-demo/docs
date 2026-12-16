@@ -77,5 +77,5 @@ curl "http://localhost:8000/todos?page=2&page_size=5" -H "X-API-Key: demo-key"
 </CodeGroup>
 
 <Tip>
-  Combina la paginación con el filtro `completed`, por ejemplo `?completed=false&page_size=20`.
+  Combina la paginación con los filtros `completed`, `priority` y `overdue`, por ejemplo `?completed=false&priority=high&page_size=20`. `overdue=true` devuelve las tareas sin completar cuya `due_date` es anterior a hoy (UTC).
 </Tip>
