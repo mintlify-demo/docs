@@ -79,3 +79,26 @@ curl "http://localhost:8000/todos?page=2&page_size=5" -H "X-API-Key: demo-key"
 <Tip>
   Combine pagination with the `completed`, `priority`, and `overdue` filters, for example `?completed=false&priority=high&page_size=20`. `overdue=true` returns incomplete todos whose `due_date` is before today (UTC).
 </Tip>
+
+## Filter by due date
+
+Set `due_date` as `YYYY-MM-DD` when you create or update a todo. Any other format, such as `"tomorrow"`, returns `422`. Send `"due_date": null` to clear it.
+
+```bash
+# Create a todo with a due date
+curl -X POST http://localhost:8000/todos \
+  -H "X-API-Key: demo-key" \
+  -H "Content-Type: application/json" \
+  -d '{"title": "Write the docs", "due_date": "2026-11-15"}'
+
+# Clear the due date
+curl -X PATCH http://localhost:8000/todos/1 \
+  -H "X-API-Key: demo-key" \
+  -H "Content-Type: application/json" \
+  -d '{"due_date": null}'
+
+# List overdue todos
+curl "http://localhost:8000/todos?overdue=true" -H "X-API-Key: demo-key"
+```
+
+`overdue=true` returns only todos that are not completed and have a `due_date` before today (UTC). Todos with no `due_date` and completed todos are never overdue. `overdue=false` returns every todo that is not overdue.

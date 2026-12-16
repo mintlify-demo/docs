@@ -79,3 +79,26 @@ curl "http://localhost:8000/todos?page=2&page_size=5" -H "X-API-Key: demo-key"
 <Tip>
   Combina la paginación con los filtros `completed`, `priority` y `overdue`, por ejemplo `?completed=false&priority=high&page_size=20`. `overdue=true` devuelve las tareas sin completar cuya `due_date` es anterior a hoy (UTC).
 </Tip>
+
+## Filtrar por fecha de vencimiento {#filter-by-due-date}
+
+Establece `due_date` en formato `YYYY-MM-DD` al crear o actualizar una tarea. Cualquier otro formato, como `"tomorrow"`, devuelve `422`. Envía `"due_date": null` para borrarla.
+
+```bash
+# Create a todo with a due date
+curl -X POST http://localhost:8000/todos \
+  -H "X-API-Key: demo-key" \
+  -H "Content-Type: application/json" \
+  -d '{"title": "Write the docs", "due_date": "2026-11-15"}'
+
+# Clear the due date
+curl -X PATCH http://localhost:8000/todos/1 \
+  -H "X-API-Key: demo-key" \
+  -H "Content-Type: application/json" \
+  -d '{"due_date": null}'
+
+# List overdue todos
+curl "http://localhost:8000/todos?overdue=true" -H "X-API-Key: demo-key"
+```
+
+`overdue=true` devuelve solo las tareas sin completar cuya `due_date` es anterior a hoy (UTC). Las tareas sin `due_date` y las tareas completadas nunca están vencidas. `overdue=false` devuelve todas las tareas que no están vencidas.
