@@ -80,6 +80,29 @@ curl "http://localhost:8000/todos?page=2&page_size=5" -H "X-API-Key: demo-key"
   Combine pagination with the `completed`, `priority`, and `overdue` filters, for example `?completed=false&priority=high&page_size=20`. `overdue=true` returns incomplete todos whose `due_date` is before today (UTC).
 </Tip>
 
+## Filter by priority
+
+Set `priority` to `low`, `medium` (the default), or `high` when you create or update a todo. Any other value, such as `"urgent"`, returns `422`.
+
+```bash
+# Create a high-priority todo
+curl -X POST http://localhost:8000/todos \
+  -H "X-API-Key: demo-key" \
+  -H "Content-Type: application/json" \
+  -d '{"title": "Write the docs", "priority": "high"}'
+
+# Lower its priority
+curl -X PATCH http://localhost:8000/todos/1 \
+  -H "X-API-Key: demo-key" \
+  -H "Content-Type: application/json" \
+  -d '{"priority": "low"}'
+
+# List high-priority todos
+curl "http://localhost:8000/todos?priority=high" -H "X-API-Key: demo-key"
+```
+
+`priority` combines with the `completed` filter and with `page` and `page_size`, for example `?priority=high&completed=false&page_size=20`.
+
 ## Filter by due date
 
 Set `due_date` as `YYYY-MM-DD` when you create or update a todo. Any other format, such as `"tomorrow"`, returns `422`. Send `"due_date": null` to clear it.
