@@ -24,6 +24,14 @@ icon: layer-group
   How many todos match your filter across all pages.
 </ResponseField>
 
+<ResponseField name="page" type="integer">
+  The page you requested, starting at `1`.
+</ResponseField>
+
+<ResponseField name="page_size" type="integer">
+  The number of items per page you requested.
+</ResponseField>
+
 <ResponseField name="total_pages" type="integer">
   How many pages there are at the current `page_size`.
 </ResponseField>

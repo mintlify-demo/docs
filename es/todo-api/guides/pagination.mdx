@@ -24,6 +24,14 @@ icon: layer-group
   Cuántas tareas coinciden con tu filtro en todas las páginas.
 </ResponseField>
 
+<ResponseField name="page" type="integer">
+  La página que solicitaste, empezando en `1`.
+</ResponseField>
+
+<ResponseField name="page_size" type="integer">
+  El número de elementos por página que solicitaste.
+</ResponseField>
+
 <ResponseField name="total_pages" type="integer">
   Cuántas páginas hay con el `page_size` actual.
 </ResponseField>
